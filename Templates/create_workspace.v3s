@@ -5,6 +5,18 @@ include ($template_directory . 'template_xml.php');
 File_New
 ;
 
+Set_File_Open_Options
+! /THEIA3D_VLB=NONE
+! /THEIA3D_KINETIC_THORAX=RTA
+/THEIA3D_MODEL=Legacy
+/THEIA3D_FOOT_SEGMENT=Marker
+! /MVNX_MODEL=2025
+! /PROMPT_FOR_MVNX_MODEL_METRICS=FALSE
+! /KINATRAX_MODEL=2026
+! /QUALISYS_PRISMA=2026
+! /QUALISYS_VLB=NONE
+;
+
 ! ==================================
 ! Load files
 ! ==================================
