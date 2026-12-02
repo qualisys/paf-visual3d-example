@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.0.1]
+- Fix to missing foot segment for Prisma Pose model.
+
 ## [2.0.0]
 - Added example how to use Prisma Pose markerless skeleton with Visual3D.
 
